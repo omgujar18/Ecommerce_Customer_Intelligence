@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/*.xlsx
+dataset/*.csv
+
+# Machine Learning Models
+models/*.pkl
+models/*.joblib
+
+# Environment
+.env
